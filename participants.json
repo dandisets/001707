@@ -1,0 +1,7 @@
+{
+  "species": {"Description": "Species of the participant"},
+  "sex": {"Description": "Sex of the participant", "Levels": {"M": "male", "F": "female"}},
+  "age": {"Description": "Age at perfusion (approximately 6 months)", "Units": "weeks"},
+  "strain": {"Description": "Mouse line"},
+  "genotype": {"Description": "App genotype: homozygous App NL-G-F knock-in or wild-type littermate/control"}
+}

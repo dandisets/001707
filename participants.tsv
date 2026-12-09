@@ -1,0 +1,5 @@
+participant_id	species	sex	age	strain	genotype
+sub-57610	Mus musculus	M	26	App NL-G-F knock-in	App NL-G-F/NL-G-F
+sub-59732	Mus musculus	F	26	App NL-G-F knock-in	App NL-G-F/NL-G-F
+sub-59783	Mus musculus	F	26	App NL-G-F knock-in (wild-type littermate)	wild type
+sub-60421	Mus musculus	M	26	App NL-G-F knock-in (wild-type littermate)	wild type
