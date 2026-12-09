@@ -10,13 +10,10 @@ access:
   status: dandi:OpenAccess
 assetsSummary:
   approach: []
-  dataStandard:
-  - identifier: RRID:SCR_016124
-    name: Brain Imaging Data Structure (BIDS)
-    schemaKey: StandardsType
+  dataStandard: []
   measurementTechnique: []
-  numberOfBytes: 369
-  numberOfFiles: 2
+  numberOfBytes: 1739
+  numberOfFiles: 6
   schemaKey: AssetsSummary
   species: []
   variableMeasured: []

@@ -1,0 +1,4 @@
+[submodule "sub-59783/micr/sub-59783_sample-brain_stain-DBH_SPIM.ome.zarr"]
+	path = sub-59783/micr/sub-59783_sample-brain_stain-DBH_SPIM.ome.zarr
+	url = https://github.com/dandizarrs/22220729-3c78-4778-ac4f-614e84b4fa67
+	datalad-id = 701a64b5-3d24-4c86-b009-5d1c8a3c4350
