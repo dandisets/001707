@@ -4,7 +4,7 @@ Whole-brain light-sheet microscopy of 6-month-old App NL-G-F knock-in mice (homo
 and wild-type littermates (WT).
 
 - Tissue processing (LifeCanvas Technologies pipeline): SHIELD preservation, sodium cholate-based
-  delipidation, refractive-index matching in SmartIndex.
+  delipidation, refractive-index matching in EasyIndex.
 - Imaging: SmartSPIM light-sheet microscope, 9x objective, 0.718 x 0.718 x 1.0 um voxels.
 - Channels: 561 nm excitation = amyloid beta (stain-ABeta); 642 nm excitation = DBH (stain-DBH).
 - Data: stitched (destriped, tile-corrected) volumes stored as multiscale OME-Zarr, one file per stain,
