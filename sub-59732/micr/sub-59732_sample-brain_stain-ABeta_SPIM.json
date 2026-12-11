@@ -1,0 +1,25 @@
+{
+  "Manufacturer": "LifeCanvas Technologies",
+  "ManufacturersModelName": "SmartSPIM",
+  "PixelSize": [
+    0.71,
+    0.71,
+    1.0
+  ],
+  "PixelSizeUnits": "um",
+  "Immersion": "EasyIndex",
+  "BodyPart": "BRAIN",
+  "SampleEnvironment": "ex vivo",
+  "SampleFixation": "SHIELD",
+  "SampleStaining": "ABeta",
+  "SamplePrimaryAntibody": "n/a",
+  "SampleSecondaryAntibody": "n/a",
+  "SampleExtractionProtocol": "SHIELD preservation, sodium cholate-based delipidation, index matching in EasyIndex (LifeCanvas Technologies protocol)",
+  "ExcitationWavelength": 561,
+  "ObjectiveMagnification": "9x",
+  "Description": "Stitched whole-brain light-sheet volume (destriped, tile-corrected), ABeta channel",
+  "SoftwareVersions": "SmartSPIM acquisition software 5.6.0.14",
+  "InstitutionName": "Massachusetts Institute of Technology",
+  "InstitutionalDepartmentName": "Picower Institute for Learning and Memory, Chung Lab",
+  "InstitutionAddress": "43 Vassar Street, Cambridge, MA 02139, USA"
+}
