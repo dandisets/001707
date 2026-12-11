@@ -18,3 +18,7 @@
 	path = sub-59732/micr/sub-59732_sample-brain_stain-ABeta_SPIM.ome.zarr
 	url = https://github.com/dandizarrs/ff8be43a-9ecb-4403-bfc2-872ebc8e10d0
 	datalad-id = f1431a02-67af-45b5-8a4e-f455724d0f26
+[submodule "sub-59732/micr/sub-59732_sample-brain_stain-DBH_SPIM.ome.zarr"]
+	path = sub-59732/micr/sub-59732_sample-brain_stain-DBH_SPIM.ome.zarr
+	url = https://github.com/dandizarrs/71e3899c-1e3e-42ec-ae57-b2b2e0b20544
+	datalad-id = f312c592-6fc5-4085-8aff-e06627286afc
