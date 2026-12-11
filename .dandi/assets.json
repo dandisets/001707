@@ -1187,7 +1187,7 @@
 "blobDateModified":
 "2026-12-10T10:13:04.910643-05:00",
 "contentSize":
-0,
+1522449713437,
 "contentUrl":
 [
 "https://api.dandiarchive.org/api/assets/56f63876-437b-4faf-adc4-ad7a35fb03ce/download/",
@@ -1198,7 +1198,7 @@
 "digest":
 {
 "dandi:dandi-zarr-checksum":
-null
+"346f810caa75e541bf94e4a6762f56f9-234731--1522449713437"
 },
 "encodingFormat":
 "application/x-zarr",
@@ -1255,11 +1255,11 @@ null
 ]
 },
 "modified":
-"2026-12-11T00:38:24.855450Z",
+"2026-12-11T01:11:03.316110Z",
 "path":
 "sub-57610/micr/sub-57610_sample-brain_stain-DBH_SPIM.ome.zarr",
 "size":
-0,
+1522449713437,
 "zarr":
 "4939a22f-9fda-41de-bdd0-fadf81f2e26e"
 },
